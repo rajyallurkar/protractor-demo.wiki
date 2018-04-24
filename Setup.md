@@ -1,4 +1,10 @@
-Use npm to install Protractor globally with:
+Pre requisites
+
+1. NodeJS Installation, 
+we need to install NodeJS to install Protractor. 
+Go to the site https://nodejs.org/en/download/ and download the necessary binary files
+
+2. Use npm to install Protractor globally with:
 
 `npm install -g protractor`
 
