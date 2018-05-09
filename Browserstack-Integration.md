@@ -14,5 +14,5 @@ exports.config = {
 
 Run your test on BrowserStack using following command:
 
-***
+
 > protractor conf/single.conf.js
