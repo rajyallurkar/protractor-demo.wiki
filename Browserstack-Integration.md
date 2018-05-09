@@ -6,4 +6,4 @@
     'browserstack.key': 'q1Z89oysfbagA8vPsVW3',
     'browserName': 'chrome'
   }
-};
+};> 
