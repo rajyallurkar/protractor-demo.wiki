@@ -42,8 +42,6 @@ To avoid invalid certificate errors while testing on BrowserStack Automate, set 
 > 'acceptSslCerts': true
 
 
-### Debugging
-
 ## Logs
 To enable logs, set the BrowserStack custom capability browserstack.debug to true.
 
