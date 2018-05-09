@@ -1,5 +1,6 @@
 Integration of Protractor with BrowserStack involves updating the config file with BrowserStack Hub URL and credentials.
 
+```
 exports.config = {
   'seleniumAddress': 'http://hub-cloud.browserstack.com/wd/hub',
 
@@ -9,13 +10,16 @@ exports.config = {
     'browserName': 'chrome'
   }
 };
+```
+
 Run your test on BrowserStack using following command:
 
-protractor conf/single.conf.js
+> protractor conf/single.conf.js
 
-Builds and projects
+## Builds and projects
 Keep track of all your automated tests using the build and project capabilities. Group your tests into builds, and builds further into projects.
 
+```
 exports.config = {
   'seleniumAddress': 'http://hub-cloud.browserstack.com/wd/hub',
 
@@ -26,17 +30,19 @@ exports.config = {
     'project': 'projectname'
   }
 };
-Self-signed certificates
+```
+
+## Self-signed certificates
 To avoid invalid certificate errors while testing on BrowserStack Automate, set the acceptSslCerts capability in your test to true.
 
-'acceptSslCerts': true
+> 'acceptSslCerts': true
 
-Logs
+## Logs
 To enable logs, set the BrowserStack custom capability browserstack.debug to true.
 
-'browserstack.debug': true
+> 'browserstack.debug': true
 
-Video recording
+## Video recording
 Videos are recorded for every BrowserStack Automate test.
 
-'browserstack.video': false
+> 'browserstack.video': false
