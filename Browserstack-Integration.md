@@ -1,4 +1,6 @@
-_exports.config = {
+
+***
+exports.config = {
   'seleniumAddress': 'http://hub-cloud.browserstack.com/wd/hub',
 
   'capabilities': {
@@ -6,4 +8,5 @@ _exports.config = {
     'browserstack.key': 'password',
     'browserName': 'chrome'
   }
-};_
+};
+***
