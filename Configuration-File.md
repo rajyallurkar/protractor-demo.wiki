@@ -1,4 +1,4 @@
-USING MULTIPLE BROWSER IN THE SAME TEST
+**USING MULTIPLE BROWSER IN THE SAME TEST**
 If you would like to test against multiple browsers, use the multi-capabilities configuration option.
 
 ```
