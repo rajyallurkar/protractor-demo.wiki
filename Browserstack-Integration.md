@@ -1,5 +1,4 @@
-
-***
+```
 exports.config = {
   'seleniumAddress': 'http://hub-cloud.browserstack.com/wd/hub',
 
@@ -9,4 +8,4 @@ exports.config = {
     'browserName': 'chrome'
   }
 };
-***
+```
